@@ -1,5 +1,5 @@
 # Persenk-Ultra
-
+***
 
 To quote the official website:
 
@@ -7,3 +7,4 @@ To quote the official website:
 
 The goal of this project is to create a web service that allows supporters and fans to track the runners' progress (at what time do they leave each aid station/checkpoint) and for the aid station volunteers to easily upload the times of arrival.
 
+The service will provide a RESTful API a mockup of which can be seen [here](http://docs.persenkultra.apiary.io/).
